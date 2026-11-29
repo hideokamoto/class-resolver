@@ -17,7 +17,9 @@
       }
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "vite build && node scripts/emit-cts-types.js",
     "verify-build": "node scripts/verify-build.js",
@@ -32,11 +34,15 @@
     "prepublishOnly": "npm run build",
     "release": "np"
   },
-  "keywords": ["resolver", "chain-of-responsibility", "typescript"],
+  "keywords": [
+    "resolver",
+    "chain-of-responsibility",
+    "typescript"
+  ],
   "author": "Hidetaka Okamoto <info@wp-kyoto.net> (https://wp-kyoto.net)",
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
+    "@biomejs/biome": "^2.0.0",
     "@types/node": "^26.0.0",
     "@vitest/coverage-v8": "^4.1.12",
     "@vitest/ui": "^4.1.12",
