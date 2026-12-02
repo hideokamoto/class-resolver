@@ -27,9 +27,10 @@ export default defineConfig({
     dts({
       include: ['libs/**/*.ts'],
       exclude: ['__tests__/**', 'node_modules/**'],
-      outDir: 'dist',
-      rollupTypes: true,
-      insertTypesEntry: true,
+      // One bundled ESM declaration file, dist/index.d.mts. scripts/emit-cts-types.js
+      // derives dist/index.d.cts from it for the CommonJS build.
+      outDirs: [{ dir: 'dist', moduleFormat: 'esm' }],
+      bundleTypes: true,
     }),
   ],
 });
