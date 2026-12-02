@@ -205,16 +205,16 @@ importers:
         version: 0.28.2
       np:
         specifier: ^12.0.0
-        version: 12.1.1(@types/node@26.6.11)(typescript@5.9.3)
+        version: 12.1.1(@types/node@26.6.11)(typescript@6.0.3)
       typescript:
-        specifier: ^5.7.2
-        version: 5.9.3
+        specifier: ^6.0.0
+        version: 6.0.3
       vite:
         specifier: ^8.0.0
         version: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)
       vite-plugin-dts:
         specifier: ^5.0.0
-        version: 5.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2))
+        version: 5.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2))
       vitest:
         specifier: ^5.0.0
         version: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2))
@@ -2516,11 +2516,6 @@ packages:
     resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
     engines: {node: '>=20'}
 
-  typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
-    engines: {node: '>=14.17'}
-    hasBin: true
-
   typescript@6.0.3:
     resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
@@ -3564,14 +3559,14 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  cosmiconfig@9.0.2(typescript@5.9.3):
+  cosmiconfig@9.0.2(typescript@6.0.3):
     dependencies:
       env-paths: 2.2.1
       import-fresh: 3.3.1
       js-yaml: 4.3.2
       parse-json: 5.2.0
     optionalDependencies:
-      typescript: 5.9.3
+      typescript: 6.0.3
 
   cross-spawn@7.0.6:
     dependencies:
@@ -4241,12 +4236,12 @@ snapshots:
       semver: 7.7.4
       validate-npm-package-license: 3.0.4
 
-  np@12.1.1(@types/node@26.6.11)(typescript@5.9.3):
+  np@12.1.1(@types/node@26.6.11)(typescript@6.0.3):
     dependencies:
       chalk: 5.6.2
       chalk-template: 1.1.2
       clipboardy: 5.3.2
-      cosmiconfig: 9.0.2(typescript@5.9.3)
+      cosmiconfig: 9.0.2(typescript@6.0.3)
       del: 8.0.1
       escape-goat: 4.0.0
       execa: 9.6.1
@@ -4777,8 +4772,6 @@ snapshots:
     dependencies:
       tagged-tag: 1.0.0
 
-  typescript@5.9.3: {}
-
   typescript@6.0.3: {}
 
   ufo@1.6.1: {}
@@ -4795,7 +4788,7 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unplugin-dts@1.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)):
+  unplugin-dts@1.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)):
     dependencies:
       '@rollup/pluginutils': 5.3.0(rollup@4.68.3)
       '@volar/typescript': 2.4.27
@@ -4805,7 +4798,7 @@ snapshots:
       kolorist: 1.8.0
       local-pkg: 1.1.2
       magic-string: 0.30.21
-      typescript: 5.9.3
+      typescript: 6.0.3
       unplugin: 2.3.11
     optionalDependencies:
       '@microsoft/api-extractor': 7.60.2(@types/node@26.6.11)
@@ -4843,9 +4836,9 @@ snapshots:
 
   validate-npm-package-name@5.0.1: {}
 
-  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)):
+  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)):
     dependencies:
-      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2))
+      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.3)(typescript@6.0.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2))
     optionalDependencies:
       '@microsoft/api-extractor': 7.60.2(@types/node@26.6.11)
       rollup: 4.68.3
