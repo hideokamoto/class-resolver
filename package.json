@@ -63,7 +63,7 @@
     "url": "https://github.com/hideokamoto/class-resolver/issues"
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": "^22.0.0 || ^24.0.0 || >=26.0.0"
   },
   "np": {
     "yarn": false
